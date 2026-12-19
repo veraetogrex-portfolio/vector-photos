@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>T86 VECTOR Photos — Library, Places, Edit, Memories</title>
+<link rel="stylesheet" href="_shared/nocturne.css">
+<link rel="stylesheet" href="../style.css">
+<style>
+  /* the whole photo app from ../, in Nocturne type; no grid on the app screen */
+  #stage{background:#07080C}
+  #stage .vp{position:absolute;left:0;top:0}
+  body.autoplay #stage :focus-visible{outline:none}
+  body.autoplay #li-cursor{transition:none}
+  #li-cursor svg{transform:scale(1.5);transform-origin:4px 3px}
+  #li-cursor.down svg{transform:scale(1.3)}
+  .li-ripple{display:none}
+</style>
+</head>
+<body>
+<div id="stage" data-title="T86 VECTOR Photos" data-url="veraetogrex-portfolio.github.io/vector-photos/gallery">
+<section class="vp" aria-label="VECTOR Photos" data-live>
+<div class="vp-shell">
+<aside class="vp-side">
+<div class="vp-brand"><span class="vp-logo"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="3"></rect><circle cx="9" cy="10" r="1.8"></circle><path d="m4 17 5-4.5 3.5 3 3-2.5 4.5 4"></path></svg></span><span><b>VECTOR</b><i>Photos</i></span></div>
+<button class="vp-new"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M4.5 15v3.5A1.5 1.5 0 0 0 6 20h12a1.5 1.5 0 0 0 1.5-1.5V15"></path></svg>Import</button>
+<nav class="vp-nav" aria-label="Sections">
+<a class="vp-nav-b" href="#library" data-nav="library" aria-current="page"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"></rect><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"></rect><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"></rect><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"></rect></svg><span>Library</span><em>2,418</em></a>
+<a class="vp-nav-b" href="#places" data-nav="places"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg><span>Places</span><em>3 cities</em></a>
+<a class="vp-nav-b" href="#edit" data-nav="edit"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"></path><circle cx="16" cy="7" r="2"></circle><circle cx="10" cy="17" r="2"></circle></svg><span>Edit</span><em>1 draft</em></a>
+<a class="vp-nav-b" href="#memories" data-nav="memories"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 13.8 9l5.7 1.8-5.7 1.9L12 18.5l-1.8-5.8L4.5 10.8 10.2 9z"></path><path d="M19 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"></path></svg><span>Memories</span><em>6 new</em></a>
+</nav>
+<div class="vp-side-sec">
+<p class="vp-side-h">Shared albums</p>
+<ol class="vp-saved"><li><img src="../assets/ferry.jpg" alt="" draggable="false"><span><b>Ferry weekend</b><small>with Leo · 64</small></span></li><li><img src="../assets/cake.jpg" alt="" draggable="false"><span><b>Ana's 30th</b><small>with Ana, Theo · 26</small></span></li><li><img src="../assets/lake.jpg" alt="" draggable="false"><span><b>Lake house</b><small>with Nadia · 118</small></span></li></ol>
+</div>
+<div class="vp-member">
+<span class="vp-member-h"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18.5h10a4 4 0 0 0 .6-8 6 6 0 0 0-11.4 1.6A3.3 3.3 0 0 0 7 18.5z"></path><path d="m9.5 14 2 2 3.5-3.5"></path></svg>Family plan · 200 GB</span>
+<b>122 GB used</b>
+<i class="vp-bar"><i style="width:61%"></i></i>
+<small>2,418 photos · 84 videos</small>
+</div>
+<div class="vp-side-foot">
+<span class="vp-quick"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 7h15M9 7V4.5h6V7M6.5 7l1 13h9l1-13"></path></svg><span>Recently deleted · 12</span></span>
+<span class="vp-quick"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"></path></svg><span>Settings</span></span>
+</div>
+</aside>
+<main class="vp-main">
+<header class="vp-top">
+<span class="vp-search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg><span>Search 2,418 photos</span><kbd>⌘K</kbd></span>
+<span class="vp-chip"><i class="vp-dot"></i><b>Synced</b> · 2 min ago</span>
+<span class="vp-chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></svg><b>October 2026</b> · Port Alder</span>
+<span class="vp-time"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"></circle><path d="M12 8v4l3 2"></path></svg>Sun, Dec 20 · 10:24</span>
+<button class="vp-bell" aria-label="Notifications"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 20a2 2 0 0 0 4 0"></path></svg><i></i></button>
+<span class="vp-me"><img class="vp-ava" src="../assets/mina.jpg" alt="Mina Park" draggable="false"><span><b>Mina Park</b><i>Family plan</i></span></span>
+</header>
+<div class="vp-views">
+<section class="vp-view vp-lib" aria-label="Library" data-v="library" data-state="live">
+<div class="vp-vh"><div><h1 class="vp-h1">Library</h1><p>October 2026 · 168 photos · Port Alder and Hillside</p></div><span class="vp-seg"><span>Years</span><span class="is-on">Months</span><span>Days</span><span>All photos</span></span></div>
+<div class="vp-card vp-people"><div><h2>People</h2><small>Recognised on this device</small></div><div class="vp-faces"><span class="vp-face"><img src="../assets/ana.jpg" alt="" draggable="false">Ana<em>214</em></span><span class="vp-face"><img src="../assets/leo.jpg" alt="" draggable="false">Leo<em>167</em></span><span class="vp-face"><img src="../assets/nadia.jpg" alt="" draggable="false">Nadia<em>305</em></span><span class="vp-face"><img src="../assets/noa.jpg" alt="" draggable="false">Noa<em>92</em></span><span class="vp-face"><img src="../assets/lena.jpg" alt="" draggable="false">Lena<em>141</em></span></div></div>
+<div class="vp-card vp-gridc">
+<div class="vp-ch"><div><h2>Oct 11 – 14 · Port Alder</h2><p>Drag a photo onto an album to add it</p></div><span class="vp-filt"><span class="is-on">All 48</span><span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z"></path></svg>12</span><span><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.5 5v14l11-7z" fill="currentColor" stroke="none"></path></svg>Videos 9</span><span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"></path><circle cx="16" cy="7" r="2"></circle><circle cx="10" cy="17" r="2"></circle></svg>Edited 3</span></span><span class="vp-link" style="margin-left:6px">Select</span></div>
+<div class="vp-grid"><figure class="vp-cell" data-ph="street-level"><img class="vp-ph" src="../assets/street-level.jpg" alt="" draggable="false"><span class="vp-badge is-burst"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="12" height="12" rx="2"></rect><path d="M4.5 15.5V6a1.5 1.5 0 0 1 1.5-1.5h9.5"></path></svg>3</span><time class="vp-t">20:55</time></figure><figure class="vp-cell" data-ph="village"><img class="vp-ph" src="../assets/village.jpg" alt="" draggable="false"><span class="vp-badge is-heart"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z"></path></svg></span><time class="vp-t">13:05</time></figure><figure class="vp-cell" data-ph="cover-city"><img class="vp-ph" src="../assets/cover-city.jpg" alt="" draggable="false"><time class="vp-t">22:10</time></figure><figure class="vp-cell is-pick" data-drag data-ph="tram"><img class="vp-ph" src="../assets/tram.jpg" alt="" draggable="false"><time class="vp-t">21:40</time></figure><figure class="vp-cell" data-ph="market"><img class="vp-ph" src="../assets/market.jpg" alt="" draggable="false"><time class="vp-t">11:30</time></figure><figure class="vp-cell" data-ph="coffee"><img class="vp-ph" src="../assets/coffee.jpg" alt="" draggable="false"><span class="vp-badge is-heart"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z"></path></svg></span><time class="vp-t">09:12</time></figure><figure class="vp-cell" data-ph="terrace"><img class="vp-ph" src="../assets/terrace.jpg" alt="" draggable="false"><time class="vp-t">17:48</time></figure><figure class="vp-cell" data-ph="croissant"><img class="vp-ph" src="../assets/croissant.jpg" alt="" draggable="false"><time class="vp-t">08:40</time></figure><figure class="vp-cell" data-ph="boat"><img class="vp-ph" src="../assets/boat.jpg" alt="" draggable="false"><span class="vp-badge is-video"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.5 5v14l11-7z" fill="currentColor" stroke="none"></path></svg>0:11</span><time class="vp-t">10:15</time></figure><figure class="vp-cell" data-ph="ferry"><img class="vp-ph" src="../assets/ferry.jpg" alt="" draggable="false"><span class="vp-badge is-video"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.5 5v14l11-7z" fill="currentColor" stroke="none"></path></svg>0:24</span><time class="vp-t">11:02</time></figure><figure class="vp-cell" data-ph="harbor-rain"><img class="vp-ph" src="../assets/harbor-rain.jpg" alt="" draggable="false"><span class="vp-badge is-edit"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"></path><circle cx="16" cy="7" r="2"></circle><circle cx="10" cy="17" r="2"></circle></svg></span><time class="vp-t">15:20</time></figure><figure class="vp-cell" data-ph="pier"><img class="vp-ph" src="../assets/pier.jpg" alt="" draggable="false"><time class="vp-t">16:44</time></figure><figure class="vp-cell" data-ph="hike"><img class="vp-ph" src="../assets/hike.jpg" alt="" draggable="false"><time class="vp-t">09:30</time></figure><figure class="vp-cell" data-ph="trail"><img class="vp-ph" src="../assets/trail.jpg" alt="" draggable="false"><time class="vp-t">12:10</time></figure><figure class="vp-cell" data-ph="lake"><img class="vp-ph" src="../assets/lake.jpg" alt="" draggable="false"><span class="vp-badge is-heart"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z"></path></svg></span><time class="vp-t">18:05</time></figure><figure class="vp-cell" data-ph="dawn"><img class="vp-ph" src="../assets/dawn.jpg" alt="" draggable="false"><time class="vp-t">07:12</time></figure><figure class="vp-cell" data-ph="cardamom-bun"><img class="vp-ph" src="../assets/cardamom-bun.jpg" alt="" draggable="false"><time class="vp-t">08:25</time></figure></div>
+</div>
+<div class="vp-card vp-albums">
+<div class="vp-ch"><div><h2>Albums</h2><p>4 albums · 2 shared</p></div><span class="vp-link">New</span></div>
+<div class="vp-alb-big" data-album>
+<img class="vp-ph" src="../assets/village.jpg" alt="" draggable="false" data-cover>
+<span class="vp-drop" data-drop="add"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>Add to album</span><span class="vp-drop" data-drop="done"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg>Added</span>
+<div class="vp-alb-cap"><span><b>Port Alder · October</b><small>Oct 11 – 14 · 3 places</small></span><em class="vp-alb-n" data-n>47</em></div>
+</div>
+<div class="vp-alb"><img src="../assets/nadia.jpg" alt="" draggable="false"><span><b>Family</b><small>Shared</small></span><i class="vp-stack"><img src="../assets/ana.jpg" alt="" draggable="false"><img src="../assets/leo.jpg" alt="" draggable="false"><img src="../assets/theo.jpg" alt="" draggable="false"></i><em>312</em></div><div class="vp-alb"><img src="../assets/croissant.jpg" alt="" draggable="false"><span><b>Food</b><small>Since 2023</small></span><i class="vp-stack"></i><em>96</em></div><div class="vp-alb"><img src="../assets/hike.jpg" alt="" draggable="false"><span><b>Hillside walks</b><small>Oct 13</small></span><i class="vp-stack"><img src="../assets/lena.jpg" alt="" draggable="false"></i><em>21</em></div>
+<p class="vp-side-h" style="margin-top:14px;padding:0">Recently added</p><div class="vp-mini" style="margin-top:8px"><img src="../assets/cardamom-bun.jpg" alt="" draggable="false"><img src="../assets/dawn.jpg" alt="" draggable="false"><img src="../assets/lake.jpg" alt="" draggable="false"></div>
+<div class="vp-ready"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 13.8 9l5.7 1.8-5.7 1.9L12 18.5l-1.8-5.8L4.5 10.8 10.2 9z"></path><path d="M19 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"></path></svg><span><b>Memory ready</b><small>Port Alder, October · 0:48</small></span></div>
+<div class="vp-store"><b>Port Alder · October</b> · 38 with location · 9 videos<i class="vp-bar"><i style="width:79%"></i></i></div>
+</div>
+
+</section>
+<section class="vp-view vp-places" aria-label="Places" data-v="places" data-state="live">
+<div class="vp-vh"><div><h1 class="vp-h1">Places</h1><p>Port Alder · 38 photos on the map</p></div><span class="vp-seg"><span>World</span><span class="is-on">City</span><span>Street</span></span></div>
+<div class="vp-card vp-mapc">
+<div class="vp-map" data-map><svg class="vp-mapbg" viewBox="0 0 808 704" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<rect class="land" width="808" height="704"></rect>
+<path class="park" d="M560 70c60-20 150-10 200 30 30 60 10 130-40 160-70 30-150 10-190-40-20-50-10-120 30-150z"></path>
+<path class="park" d="M60 470c40-20 100-10 120 20 10 40-20 70-70 70-40 0-70-50-50-90z"></path>
+<path class="sea" d="M0 600C150 560 290 618 410 548S620 470 808 432V704H0z"></path>
+<path class="lane" d="M120 120 220 160 300 120 400 150M150 260 240 240 330 270 410 240M120 340 210 360 300 330 390 360M200 90 220 450M300 80 320 470M400 110 390 450"></path>
+<path class="road" d="M40 200C160 230 300 180 470 230S700 300 790 260"></path>
+<path class="road" d="M260 40C250 180 280 300 330 420S430 520 470 560"></path>
+<path class="road" d="M470 230C520 320 560 380 640 410"></path>
+<path class="rail" d="M60 410C150 400 210 390 236 388S330 400 420 450 520 470 560 470"></path>
+<text class="dist" x="170" y="104">Old Quarter</text>
+<text class="dist" x="480" y="398">Harbor</text>
+<text class="dist" x="600" y="64">Hillside</text>
+<text class="dist" x="560" y="640" style="fill:#2E3945">Alder Bay</text>
+<text class="street" x="48" y="186">Harbour Rd</text><text class="street" x="270" y="470" transform="rotate(62 270 470)">Mill St</text><text class="street" x="74" y="402">Tram 12</text><text class="street" x="520" y="320" transform="rotate(38 520 320)">Hill Rd</text><text class="street" x="410" y="140">Rose Ln</text>
+<g class="scale"><path d="M28 668h80"></path><path d="M28 662v12M108 662v12"></path><text x="116" y="672">500 m</text></g>
+</svg><svg class="vp-mapbg vp-route-l" viewBox="0 0 808 704" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><mask id="vp-route-m" maskUnits="userSpaceOnUse" x="0" y="0" width="808" height="704"><polyline class="route-m" points="178,211 250,146 352,205 372,330 236,388" pathLength="100"></polyline></mask><ellipse class="zone" cx="275" cy="270" rx="170" ry="168"></ellipse><polyline class="route" points="178,211 250,146 352,205 372,330 236,388" mask="url(#vp-route-m)"></polyline></svg><span class="vp-clu is-on" data-clu="oldq" style="left:275px;top:282px"><img src="../assets/street-level.jpg" alt="" draggable="false"><em>18</em></span><span class="vp-clu" data-clu="harbor" style="left:512px;top:452px"><img src="../assets/boat.jpg" alt="" draggable="false"><em>11</em></span><span class="vp-clu" data-clu="hill" style="left:632px;top:178px"><img src="../assets/hike.jpg" alt="" draggable="false"><em>9</em></span><span class="vp-one" style="left:604px;top:452px"><img src="../assets/pier.jpg" alt="" draggable="false"></span><span class="vp-one" style="left:724px;top:352px"><img src="../assets/trail.jpg" alt="" draggable="false"></span><span class="vp-one" style="left:118px;top:506px"><img src="../assets/park.jpg" alt="" draggable="false"></span><span class="vp-one" style="left:700px;top:120px"><img src="../assets/lake.jpg" alt="" draggable="false"></span><span class="vp-pin" data-pin="coffee" style="left:178px;top:211px;--fx:97px;--fy:71px"><img src="../assets/coffee.jpg" alt="" draggable="false"><time>09:12</time></span><span class="vp-pin" data-pin="market" style="left:250px;top:146px;--fx:25px;--fy:136px"><img src="../assets/market.jpg" alt="" draggable="false"><time>11:30</time></span><span class="vp-pin" data-pin="village" style="left:352px;top:205px;--fx:-77px;--fy:77px"><img src="../assets/village.jpg" alt="" draggable="false"><time>13:05</time></span><span class="vp-pin" data-pin="terrace" style="left:372px;top:330px;--fx:-97px;--fy:-48px"><img src="../assets/terrace.jpg" alt="" draggable="false"><time>17:48</time></span><span class="vp-pin is-ring" data-pin="tram" style="left:236px;top:388px;--fx:39px;--fy:-106px"><img src="../assets/tram.jpg" alt="" draggable="false"><time>21:40</time></span></div>
+<div class="vp-maptools"><span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 4 8.5 4.5L12 13 3.5 8.5z"></path><path d="m3.5 12.5 8.5 4.5 8.5-4.5"></path></svg>Photos</span><span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></svg>Oct 11 – 14</span><span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8.5" r="3.2"></circle><path d="M3.5 19a5.5 5.5 0 0 1 11 0M16 5.5a3.2 3.2 0 0 1 0 6.3M17.5 14.2A5.5 5.5 0 0 1 20.5 19"></path></svg>Everyone</span></div>
+<span class="vp-north"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 16 20l-4-3-4 3z"></path></svg>N</span>
+<div class="vp-zoom"><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></span><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path></svg></span></div>
+</div>
+<div class="vp-card vp-col">
+<div class="vp-pside" data-side="clusters"><div class="vp-ch"><div><h2>Port Alder</h2><p>38 photos with location · Oct 11 – 14</p></div><span class="vp-link">Cities</span></div>
+<div class="vp-side-list"><div class="vp-row"><img src="../assets/street-level.jpg" alt="" draggable="false"><span><b>Old Quarter</b><small>Oct 11</small></span><em>18</em></div><div class="vp-row"><img src="../assets/boat.jpg" alt="" draggable="false"><span><b>Harbor</b><small>Oct 12</small></span><em>11</em></div><div class="vp-row"><img src="../assets/hike.jpg" alt="" draggable="false"><span><b>Hillside</b><small>Oct 13</small></span><em>9</em></div><div class="vp-row"><img src="../assets/dawn.jpg" alt="" draggable="false"><span><b>Without location</b><small>Oct 11 – 14</small></span><em>10</em></div></div>
+<div class="vp-day"><span><b>3</b>Districts</span><span><b>4</b>Days</span><span><b>12.8 km</b>Covered</span></div><div class="vp-hours"><p>Photos by day</p><div class="vp-dayrow"><span>Oct 11</span><i><b style="width:100%"></b></i><em>18</em></div><div class="vp-dayrow"><span>Oct 12</span><i><b style="width:61%"></b></i><em>11</em></div><div class="vp-dayrow"><span>Oct 13</span><i><b style="width:50%"></b></i><em>9</em></div><div class="vp-dayrow"><span>Oct 14</span><i><b style="width:56%"></b></i><em>10</em></div></div></div><div class="vp-pside" data-side="open"><div class="vp-ch"><div><h2>Old Quarter · Oct 11</h2><p>5 of 18 photos · in shooting order</p></div><span class="vp-link">All 18</span></div>
+<div class="vp-side-list"><div class="vp-row"><img src="../assets/coffee.jpg" alt="" draggable="false"><span><b>Kettle & Crane</b><small>Old Quarter</small></span><em>09:12</em></div><div class="vp-row"><img src="../assets/market.jpg" alt="" draggable="false"><span><b>Morning market</b><small>Old Quarter</small></span><em>11:30</em></div><div class="vp-row"><img src="../assets/village.jpg" alt="" draggable="false"><span><b>Rose Lane</b><small>Old Quarter</small></span><em>13:05</em></div><div class="vp-row"><img src="../assets/terrace.jpg" alt="" draggable="false"><span><b>Corner café</b><small>Old Quarter</small></span><em>17:48</em></div><div class="vp-row is-on"><img src="../assets/tram.jpg" alt="" draggable="false"><span><b>Tram 12</b><small>Old Quarter</small></span><em>21:40</em></div></div>
+<div class="vp-day"><span><b>09:12</b>First photo</span><span><b>21:40</b>Last photo</span><span><b>3.1 km</b>Between them</span></div><div class="vp-hours"><p>Photos by hour · Oct 11</p><div class="vp-bars"><i style="height:20px"></i><i style="height:36px" class="is-on"></i><i style="height:20px"></i><i style="height:52px" class="is-on"></i><i style="height:20px"></i><i style="height:36px" class="is-on"></i><i style="height:4px"></i><i style="height:20px"></i><i style="height:20px"></i><i style="height:36px" class="is-on"></i><i style="height:20px"></i><i style="height:4px"></i><i style="height:20px"></i><i style="height:36px" class="is-on"></i><i style="height:4px"></i></div><div class="vp-bars-x"><span>08</span><span>12</span><span>16</span><span>20</span></div></div></div>
+</div>
+</section>
+<section class="vp-view vp-edit" aria-label="Edit" data-v="edit" data-state="live">
+<div class="vp-vh"><div><h1 class="vp-h1">Edit</h1><p>Tram 12 · Old Quarter · Oct 11, 21:40</p></div><span class="vp-seg"><span class="is-on">Compare</span><span>Original</span><span>Edited</span></span></div>
+<div class="vp-card vp-stagec">
+<div class="vp-stage" style="--split:0%" data-stage>
+<img class="vp-ph vp-before" src="../assets/tram.jpg" alt="Tram 12 at night, original" draggable="false">
+<img class="vp-ph vp-after" src="../assets/tram.jpg" alt="Tram 12 at night, edited" draggable="false">
+<span class="vp-tag l">After</span><span class="vp-tag r">Before</span>
+<span class="vp-line" data-split><span class="vp-knob"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 7-5 5 5 5M15 7l5 5-5 5"></path></svg></span></span>
+<span class="vp-zoomchip">Fit · 100%</span>
+<div class="vp-glass"><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3v14.5H21M3 6.5h14.5V21"></path></svg>Crop</span><span class="is-on"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"></path><circle cx="16" cy="7" r="2"></circle><circle cx="10" cy="17" r="2"></circle></svg>Adjust</span><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="10" r="5.5"></circle><circle cx="15" cy="10" r="5.5"></circle><circle cx="12" cy="15" r="5.5"></circle></svg>Filters</span><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 20 11-11M14 4v3M19.5 9.5h-3M17.9 5.6l-2 2M10.5 5.6l1.4 1.4"></path></svg>Auto</span><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 7.5 4.5 12 9 16.5"></path><path d="M4.5 12h10a5 5 0 0 1 0 10H12"></path></svg>Undo</span></div>
+</div>
+</div>
+<div class="vp-card vp-col">
+<div class="vp-ch"><div><h2>Adjust</h2><p><span data-hint="0">Drag the line to compare</span><span data-hint="1">Edited half shown left of the line</span></p></div></div>
+<svg class="vp-hist" viewBox="0 0 260 92" preserveAspectRatio="none" aria-hidden="true"><path class="hr" d="M0,92 L0.0,87.2 L4.3,87.2 L8.7,87.2 L13.0,87.1 L17.3,87.0 L21.7,86.8 L26.0,86.6 L30.3,86.1 L34.7,85.3 L39.0,84.2 L43.3,82.6 L47.7,80.5 L52.0,77.7 L56.3,74.2 L60.7,70.3 L65.0,66.1 L69.3,61.8 L73.7,57.9 L78.0,54.7 L82.3,52.7 L86.7,51.9 L91.0,52.6 L95.3,54.6 L99.7,57.6 L104.0,61.4 L108.3,65.4 L112.7,69.3 L117.0,72.7 L121.3,75.5 L125.7,77.4 L130.0,78.5 L134.3,78.8 L138.7,78.3 L143.0,77.1 L147.3,75.5 L151.7,73.6 L156.0,71.4 L160.3,69.2 L164.7,67.2 L169.0,65.4 L173.3,64.0 L177.7,63.2 L182.0,62.9 L186.3,63.2 L190.7,64.1 L195.0,65.4 L199.3,67.2 L203.7,69.3 L208.0,71.6 L212.3,73.9 L216.7,76.2 L221.0,78.3 L225.3,80.1 L229.7,81.7 L234.0,83.1 L238.3,84.2 L242.7,85.0 L247.0,85.7 L251.3,86.2 L255.7,86.5 L260.0,86.8 L260,92 Z"></path><path class="hg" d="M0,92 L0.0,87.1 L4.3,87.0 L8.7,86.9 L13.0,86.6 L17.3,86.2 L21.7,85.6 L26.0,84.6 L30.3,83.2 L34.7,81.3 L39.0,78.9 L43.3,75.9 L47.7,72.4 L52.0,68.7 L56.3,64.9 L60.7,61.5 L65.0,58.7 L69.3,56.9 L73.7,56.2 L78.0,56.6 L82.3,58.2 L86.7,60.7 L91.0,63.7 L95.3,66.8 L99.7,69.8 L104.0,72.3 L108.3,74.1 L112.7,75.1 L117.0,75.4 L121.3,74.9 L125.7,73.9 L130.0,72.6 L134.3,71.0 L138.7,69.4 L143.0,68.0 L147.3,66.9 L151.7,66.1 L156.0,65.9 L160.3,66.2 L164.7,66.9 L169.0,68.2 L173.3,69.7 L177.7,71.6 L182.0,73.6 L186.3,75.6 L190.7,77.5 L195.0,79.4 L199.3,81.0 L203.7,82.4 L208.0,83.6 L212.3,84.6 L216.7,85.3 L221.0,85.9 L225.3,86.3 L229.7,86.6 L234.0,86.8 L238.3,87.0 L242.7,87.0 L247.0,87.1 L251.3,87.1 L255.7,87.2 L260.0,87.2 L260,92 Z"></path><path class="hb" d="M0,92 L0.0,86.7 L4.3,86.4 L8.7,85.8 L13.0,85.0 L17.3,83.8 L21.7,82.1 L26.0,80.0 L30.3,77.5 L34.7,74.5 L39.0,71.3 L43.3,68.0 L47.7,65.0 L52.0,62.5 L56.3,60.8 L60.7,60.0 L65.0,60.2 L69.3,61.2 L73.7,63.0 L78.0,65.1 L82.3,67.3 L86.7,69.2 L91.0,70.8 L95.3,71.8 L99.7,72.2 L104.0,72.1 L108.3,71.6 L112.7,70.8 L117.0,70.0 L121.3,69.4 L125.7,68.9 L130.0,68.8 L134.3,69.1 L138.7,69.8 L143.0,70.9 L147.3,72.2 L151.7,73.8 L156.0,75.5 L160.3,77.2 L164.7,78.9 L169.0,80.5 L173.3,81.9 L177.7,83.1 L182.0,84.1 L186.3,84.9 L190.7,85.6 L195.0,86.1 L199.3,86.4 L203.7,86.7 L208.0,86.9 L212.3,87.0 L216.7,87.1 L221.0,87.1 L225.3,87.2 L229.7,87.2 L234.0,87.2 L238.3,87.2 L242.7,87.2 L247.0,87.2 L251.3,87.2 L255.7,87.2 L260.0,87.2 L260,92 Z"></path><path class="h0" d="M0,92 L0.0,87.1 L4.3,87.1 L8.7,87.0 L13.0,86.8 L17.3,86.4 L21.7,85.8 L26.0,84.9 L30.3,83.5 L34.7,81.5 L39.0,78.8 L43.3,75.3 L47.7,71.0 L52.0,66.1 L56.3,60.8 L60.7,55.4 L65.0,50.5 L69.3,46.6 L73.7,44.0 L78.0,43.0 L82.3,43.7 L86.7,46.1 L91.0,49.7 L95.3,54.2 L99.7,58.9 L104.0,63.4 L108.3,67.2 L112.7,70.1 L117.0,72.0 L121.3,72.6 L125.7,72.3 L130.0,71.1 L134.3,69.2 L138.7,66.9 L143.0,64.4 L147.3,62.0 L151.7,59.9 L156.0,58.2 L160.3,57.1 L164.7,56.8 L169.0,57.2 L173.3,58.3 L177.7,60.0 L182.0,62.2 L186.3,64.9 L190.7,67.7 L195.0,70.6 L199.3,73.4 L203.7,76.0 L208.0,78.4 L212.3,80.4 L216.7,82.1 L221.0,83.4 L225.3,84.5 L229.7,85.3 L234.0,85.9 L238.3,86.3 L242.7,86.6 L247.0,86.8 L251.3,87.0 L255.7,87.1 L260.0,87.1 L260,92 Z"></path><path class="h1" d="M0,92 L0.0,87.2 L4.3,87.2 L8.7,87.2 L13.0,87.2 L17.3,87.2 L21.7,87.2 L26.0,87.2 L30.3,87.1 L34.7,87.1 L39.0,87.0 L43.3,86.8 L47.7,86.4 L52.0,85.8 L56.3,84.9 L60.7,83.5 L65.0,81.5 L69.3,78.8 L73.7,75.3 L78.0,71.0 L82.3,66.1 L86.7,60.8 L91.0,55.4 L95.3,50.5 L99.7,46.6 L104.0,44.0 L108.3,43.0 L112.7,43.7 L117.0,46.1 L121.3,49.7 L125.7,54.2 L130.0,58.9 L134.3,63.4 L138.7,67.2 L143.0,70.1 L147.3,72.0 L151.7,72.6 L156.0,72.3 L160.3,71.1 L164.7,69.2 L169.0,66.9 L173.3,64.4 L177.7,62.0 L182.0,59.9 L186.3,58.2 L190.7,57.1 L195.0,56.8 L199.3,57.2 L203.7,58.3 L208.0,60.0 L212.3,62.2 L216.7,64.9 L221.0,67.7 L225.3,70.6 L229.7,73.4 L234.0,76.0 L238.3,78.4 L242.7,80.4 L247.0,82.1 L251.3,83.4 L255.7,84.5 L260.0,85.3 L260,92 Z"></path></svg>
+<div class="vp-sliders"><div class="vp-sl" data-hot><span>Light</span><em>+18</em><span class="vp-track"><i style="width:9.0%"></i><b style="left:59.0%"></b></span></div><div class="vp-sl" data-hot><span>Warmth</span><em>+12</em><span class="vp-track"><i style="width:6.0%"></i><b style="left:56.0%"></b></span></div><div class="vp-sl"><span>Contrast</span><em>+4</em><span class="vp-track"><i style="width:2.0%"></i><b style="left:52.0%"></b></span></div><div class="vp-sl"><span>Shadows</span><em>+22</em><span class="vp-track"><i style="width:11.0%"></i><b style="left:61.0%"></b></span></div></div>
+<p class="vp-side-h" style="margin-top:16px;padding:0">Presets</p>
+<div class="vp-presets"><span class=""><img class="vp-pf-o" src="../assets/tram.jpg" alt="" draggable="false"><em>Original</em></span><span class="is-on"><img class="vp-pf-w" src="../assets/tram.jpg" alt="" draggable="false"><em>Warm night</em></span><span class=""><img class="vp-pf-v" src="../assets/tram.jpg" alt="" draggable="false"><em>Vivid</em></span><span class=""><img class="vp-pf-m" src="../assets/tram.jpg" alt="" draggable="false"><em>Mono</em></span></div>
+<dl class="vp-meta" style="margin-top:16px"><div><dt>Taken</dt><dd>Oct 11, 21:40</dd></div><div><dt>Place</dt><dd>Old Quarter</dd></div><div><dt>Size</dt><dd class="vp-mono">4032 × 3024</dd></div><div><dt>Exposure</dt><dd class="vp-mono">ƒ/1.8 · 1/60</dd></div></dl>
+<p class="vp-hist-note">Edited Oct 12 · 4 adjustments · original kept</p>
+<div class="vp-acts" style="margin-top:auto"><button class="vp-ghost">Revert</button><button class="vp-cta">Save edit</button></div>
+</div>
+</section>
+<section class="vp-view vp-mem" aria-label="Memories" data-v="memories" data-state="live">
+<div class="vp-vh"><div><h1 class="vp-h1">Memories</h1><p>6 new this month · made on this device</p></div><span class="vp-seg"><span class="is-on">For you</span><span>Trips</span><span>People</span></span></div>
+<div class="vp-player" data-player>
+<img class="vp-ph vp-kb" src="../assets/village.jpg" alt="" draggable="false">
+<div class="vp-slide-in" style="left:0;right:0"><img class="vp-ph" src="../assets/tram.jpg" alt="" draggable="false"></div>
+<div class="vp-prog"><i class=""><b style="width:0%"></b></i><i class=""><b style="width:0%"></b></i><i class=""><b style="width:0%"></b></i><i class=""><b style="width:0%"></b></i><i class=""><b style="width:0%"></b></i><i class=""><b style="width:0%"></b></i><i class=""><b style="width:0%"></b></i><i class=""><b style="width:0%"></b></i><i class=""><b style="width:0%"></b></i><i class=""><b style="width:0%"></b></i><i class=""><b style="width:0%"></b></i><i class=""><b style="width:0%"></b></i><i class=""><b style="width:0%"></b></i><i class=""><b style="width:0%"></b></i><i class=""><b style="width:0%"></b></i><i class=""><b style="width:0%"></b></i></div>
+<div class="vp-ptop"><b>Port Alder, October 2026</b><em data-count>1 / 32</em></div>
+<span class="vp-pmusic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V6l11-2v12"></path><circle cx="6.5" cy="18" r="2.5"></circle><circle cx="17.5" cy="16" r="2.5"></circle></svg>Slow Harbor · <b data-pt style="font-weight:inherit">0:00</b> / 0:48</span>
+<div class="vp-next"><img src="../assets/boat.jpg" alt="" draggable="false"><img src="../assets/ferry.jpg" alt="" draggable="false"><img src="../assets/market.jpg" alt="" draggable="false"><img src="../assets/hike.jpg" alt="" draggable="false"><em>+28</em></div>
+<span class="vp-pcap" data-pcap>Rose Lane · Old Quarter · Oct 11, 13:05</span>
+<div class="vp-pctl"><span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 5.5v13l-9-6.5zM6 5.5v13"></path></svg></span><span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14M16 5v14" stroke-width="3"></path></svg></span><span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 5.5v13l9-6.5zM18 5.5v13"></path></svg></span></div>
+</div><div class="vp-mgrid">
+<div class="vp-mcard is-big" data-mem><img class="vp-ph" src="../assets/village.jpg" alt="" draggable="false"><div class="vp-mcap"><span><b>Port Alder, October 2026</b><small>32 photos · 0:48 · with music</small><i class="vp-with"><i class="vp-stack"><img src="../assets/leo.jpg" alt="" draggable="false"><img src="../assets/ana.jpg" alt="" draggable="false"></i>With Leo and Ana · <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V6l11-2v12"></path><circle cx="6.5" cy="18" r="2.5"></circle><circle cx="17.5" cy="16" r="2.5"></circle></svg>Slow Harbor</i></span><button class="vp-play" data-play><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.5 5v14l11-7z" fill="currentColor" stroke="none"></path></svg>Play</button></div></div>
+<div class="vp-mcard"><img class="vp-ph" src="../assets/market.jpg" alt="" draggable="false"><div class="vp-mcap"><span><b>Sunday Market</b><small>Oct 12 · 14 photos</small></span></div></div><div class="vp-mcard"><img class="vp-ph" src="../assets/cake.jpg" alt="" draggable="false"><div class="vp-mcap"><span><b>Ana's 30th</b><small>Nov 2 · 26 photos</small></span></div></div>
+</div>
+<div class="vp-card vp-col">
+<div class="vp-ch"><div><h2>Port Alder, October 2026</h2><p>32 of 48 photos · 0:48</p></div></div>
+<div class="vp-onday">
+<div class="vp-row"><img src="../assets/village.jpg" alt="" draggable="false"><span><b>Rose Lane</b><small>Oct 11 · 13:05</small></span><em>1</em></div>
+<div class="vp-row" data-mrow><img src="../assets/tram.jpg" alt="" draggable="false"><span><b>Tram 12</b><small>Oct 11 · 21:40</small></span><em>2</em></div>
+<div class="vp-row"><img src="../assets/boat.jpg" alt="" draggable="false"><span><b>Harbor boats</b><small>Oct 12 · 10:15</small></span><em>3</em></div>
+</div>
+<div class="vp-day"><span><b><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V6l11-2v12"></path><circle cx="6.5" cy="18" r="2.5"></circle><circle cx="17.5" cy="16" r="2.5"></circle></svg></b>Slow Harbor</span><span><b>0:48</b>Length</span><span><b><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3.5M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"></path></svg></b>Share</span></div>
+<div class="vp-hours"><p>Trip by day · 48 photos</p><div class="vp-dayrow"><span>Oct 11 · Old Quarter</span><i><b style="width:100%"></b></i><em>18</em></div><div class="vp-dayrow"><span>Oct 12 · Harbor</span><i><b style="width:61%"></b></i><em>11</em></div><div class="vp-dayrow"><span>Oct 13 · Hillside</span><i><b style="width:50%"></b></i><em>9</em></div><div class="vp-dayrow"><span>Oct 14 · Bay</span><i><b style="width:56%"></b></i><em>10</em></div></div>
+
+</div>
+</section>
+</div>
+</main>
+</div>
+</section>
+</div>
+<script src="_shared/stage.js"></script>
+<script src="../script.js"></script>
+<script>
+// T86 VECTOR Photos — the demo of the reel stage (T86PhotosGallery.html). Gestures on the VECTOR grid of the brief:
+// grab Tram 12 at 88, let go on the album at 124 (the cover and 48 by 140), Places 194, Old Quarter 300, Edit 406,
+// grab the compare line 512 and let go at two thirds by 547, Memories 618, Play 688 (the tram slides in at 741), Library 829;
+// frames 882–899 equal frame 0. Between the gestures the hand reads what just changed. A click lands 70 ms before its frame.
+// Camera keys live in _reels/T86/reel.json.
+const app = document.querySelector('.vp').vp;
+const at = (sel, dx = 0, dy = 0) => { const r = Stage.rect(document.querySelector(sel)); return [r.cx + dx, r.cy + dy]; };
+const OUT_IN = [1478, 600], OUT_END = [1478, 380];   // the hand comes in from the right edge and leaves the same way: frame 0 and the tail have no cursor
+const F = f => Math.round(f * 1000 / 60);
+Stage.init({
+  reset: () => app.reset(),
+  cursorStart: OUT_IN,
+  async demo(s) {
+    const t0 = performance.now() + (s.autoplay ? 35 : 0);   // the reel runner shoots frame 0 40 ms after the demo starts: count frames from frame 0
+    const left = f => Math.max(16, F(f) - (performance.now() - t0));
+    const to = async (target, f1, arc = .05) => s.move(typeof target === 'string' ? at(target) : target, Math.max(60, left(f1)), { arc });
+    const click = async (target, f, arc = .06) => { await to(target, f - 4.2, arc); await s.click(null, { hold: 70 }); };
+    s.cursor.set(...OUT_IN);
+    await s.until(t0, F(53));
+    // Library: the tram goes into the album
+    const grab = at('[data-drag]', 10, 6);
+    await to(grab, 86, .07);
+    s.cursor.grab(true);
+    await s.until(t0, F(88));
+    await s.down();                                                          // frame 88: the photo lifts out of its cell
+    const alb = at('[data-album]', -30, 10);
+    await s.move(alb, left(122), { arc: .1 });                               // one smooth carry in a light arc: by frame 120 over the album's edge
+    await s.until(t0, F(124));
+    await s.up();                                                            // frame 124: let go — by 140 the tram is the cover and the count says 48
+    s.cursor.grab(false);
+    await to(at('[data-n]', 26, 18), 156, .04);                              // reads 48
+    await click('[data-nav="places"]', 194, .06);                            // frame 194: Places — the sidebar stays, the work area changes
+    await to(at('[data-clu="harbor"]', 0, 50), 244, .05);                    // passes the Harbor group
+    await to(at('[data-clu="oldq"]', 20, 22), 286, .05);
+    await click(at('[data-clu="oldq"]', 8, 6), 300, .03);                    // frame 300: Old Quarter spreads into five photos, the path draws
+    await to(at('[data-pin="tram"]', 26, 34), 340, .05);                     // 21:40 on the tram
+    await to(at('[data-pin="village"]', 26, 30), 372, .04);                  // back up the day: 13:05
+    await click('[data-nav="edit"]', 406, .06);                              // frame 406: Edit
+    const line = at('[data-split] .vp-knob');
+    const stg = Stage.rect(document.querySelector('[data-stage]'));
+    await to([line[0] + 6, line[1] + 4], 508, .05);
+    s.cursor.grab(true);
+    await s.until(t0, F(512));
+    await s.down();                                                          // frame 512: the line follows the hand
+    await s.move([stg.x + stg.w * .66, line[1]], left(546), { arc: 0 });     // one smooth pull to two thirds
+    await s.until(t0, F(547));
+    await s.up();                                                            // frame 547: the warm half fills two thirds of the photo
+    s.cursor.grab(false);
+    await to(at('.vp-sl[data-hot] em', 4, 10), 584, .05);                    // reads Light +18
+    await click('[data-nav="memories"]', 618, .06);                          // frame 618: Memories
+    await to(at('.vp-mcard.is-big .vp-mcap b', 60, 20), 660, .05);           // reads the memory's name
+    await click(at('[data-play]', 6, 2), 688, .03);                          // frame 688: the memory opens in place and plays
+    await to(at('[data-count]', 20, 26), 734, .05);                          // frame 741: 2 / 32, the tram slides in
+    await to(at('[data-mrow]', 60, 10), 790, .04);                           // Tram 12 marked on the right
+    await s.until(t0, F(806));
+    await click('[data-nav="library"]', 829, .06);                           // frame 829: Library — the tram back in the grid, 47, the map closed
+    await to(OUT_END, 868, .04);                                             // out by frame 868, the screen settles by 882: frames 882–899 are frame 0
+    s.cursor.hide();
+    await s.until(t0, F(900));
+  },
+});
+</script>
+</body>
+</html>
